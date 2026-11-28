@@ -1,0 +1,17 @@
+name = "book_ramsey_offdiag"
+version = "0.1.0"
+keywords = ["math", "ramsey", "combinatorics"]
+defaultTargets = ["BookRamseyOffDiag"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "BookRamseyOffDiag"
